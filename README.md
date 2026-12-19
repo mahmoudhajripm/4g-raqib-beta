@@ -4,7 +4,7 @@
 
 **[⬇ Download the app / Télécharger / تنزيل التطبيق](https://github.com/mahmoudhajripm/4g-raqib-beta/raw/main/4g-raqib-beta.apk)**
 
-Version 0.3.0-beta.2 · Android 9+ · أندرويد 9 أو أحدث
+Version 0.4.0-beta.3 · Android 9+ · أندرويد 9 أو أحدث
 
 <img src="qr-download.png" width="140" alt="QR code to this page">
 
@@ -24,6 +24,10 @@ A sister app of [WIFI RAQIB](https://github.com/mahmoudhajripm/wifi-raqib-beta).
 - التطبيقات الأخرى مقفلة **ودون إنترنت**. إن فتحها الطفل تظهر شاشة القفل.
 - عند انتهاء الوقت يُقفل الهاتف حتى تُدخل **رمزك السري**.
 - إن أوقف أحدهم الحماية (VPN) يُقفل الهاتف فورًا.
+- **جديد:** ملف لكل طفل (الاسم والتطبيقات والأوقات) لتبدأ الجلسة بلمسة واحدة.
+- **جديد:** حدّ يومي للألعاب ولمواقع التواصل، مثلًا ساعة في اليوم مهما تعددت الجلسات.
+- **جديد:** ملخّص بعد كل جلسة: الوقت في كل تطبيق، ومحاولات فتح تطبيقات مقفلة، وسجل الجلسات السابقة.
+- **جديد (للمتقدمين، اختياري):** الوضع الصارم على هاتف احتياطي بلا حسابات، يُفعَّل مرة واحدة عبر الكمبيوتر (adb).
 - كل شيء على هاتفك: بلا حساب ولا خادم، والتطبيق لا يملك إذن الإنترنت أصلًا.
 
 **التثبيت**
@@ -50,6 +54,10 @@ A sister app of [WIFI RAQIB](https://github.com/mahmoudhajripm/wifi-raqib-beta).
 - Les autres applis sont bloquées **et hors ligne**. Si l’enfant les ouvre, l’écran de blocage apparaît.
 - Quand le temps est écoulé, le téléphone se verrouille jusqu’à votre **code parent**.
 - Si quelqu’un coupe la protection (VPN), le téléphone se verrouille aussitôt.
+- **Nouveau :** un profil par enfant (nom, applis, temps) pour lancer la session en une touche.
+- **Nouveau :** une limite par jour pour les jeux et les réseaux sociaux, par exemple 1 heure par jour quel que soit le nombre de sessions.
+- **Nouveau :** un résumé après chaque session : temps par appli, tentatives d’ouvrir des applis bloquées, et l’historique des sessions.
+- **Nouveau (avancé, facultatif) :** le mode strict sur un téléphone de réserve sans compte, activé une seule fois depuis un ordinateur (adb).
 - Tout reste sur votre téléphone : pas de compte, pas de serveur, l’appli n’a même pas la permission Internet.
 
 **Installer**
@@ -74,6 +82,10 @@ A sister app of [WIFI RAQIB](https://github.com/mahmoudhajripm/wifi-raqib-beta).
 - Other apps are locked **and offline**. If your child opens one, the lock screen appears.
 - When time is up, the phone locks until you enter your **parent PIN**.
 - If someone turns the protection (VPN) off, the phone locks right away.
+- **New:** a profile for each child (name, apps, times) so a session starts with one tap.
+- **New:** a daily limit for games and for social apps, for example 1 hour a day however many sessions.
+- **New:** a summary after each session: time in each app, tries to open locked apps, and a list of past sessions.
+- **New (advanced, optional):** strict mode for a spare phone with no accounts, turned on once from a computer (adb).
 - Everything stays on your phone: no account, no server, the app does not even have the Internet permission.
 
 **Install**
