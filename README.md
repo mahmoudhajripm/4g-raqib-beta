@@ -4,7 +4,7 @@
 
 **[⬇ Download the app / Télécharger / تنزيل التطبيق](https://github.com/mahmoudhajripm/4g-raqib-beta/raw/main/4g-raqib-beta.apk)**
 
-Version 0.3.0-beta.1 · Android 9+ · أندرويد 9 أو أحدث
+Version 0.3.0-beta.2 · Android 9+ · أندرويد 9 أو أحدث
 
 <img src="qr-download.png" width="140" alt="QR code to this page">
 
