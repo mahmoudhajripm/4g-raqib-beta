@@ -1,3 +1,17 @@
+# 4G RAQIB is now part of RAQIB · 4G رقيب أصبح جزءًا من رقيب · 4G RAQIB fait maintenant partie de RAQIB
+
+> **👉 Get the new app here · حمّل التطبيق الجديد من هنا · Téléchargez la nouvelle appli ici: [RAQIB](https://github.com/mahmoudhajripm/wifi-raqib-beta)**
+>
+> RAQIB = Home Wi-Fi + This phone (4G), in one app. Uninstall 4G RAQIB first (press and hold its icon → Uninstall), then install RAQIB and set your PIN again (2 minutes).
+>
+> رقيب = واي فاي المنزل + هذا الهاتف (4G) في تطبيق واحد. احذف 4G رقيب أولًا (اضغط مطولًا على أيقونته ← إلغاء التثبيت)، ثم ثبّت رقيب وأعد ضبط رمزك (دقيقتان).
+>
+> RAQIB = Wi-Fi de la maison + Ce téléphone (4G), dans une seule appli. Désinstallez d’abord 4G RAQIB (appui long sur l’icône → Désinstaller), puis installez RAQIB et refaites votre code (2 minutes).
+
+The old 4G RAQIB download below stays available but will not be updated.
+
+---
+
 # 4G RAQIB · رقيب 4G: beta
 
 **Lend your phone to your child, safely · Prêtez votre téléphone à votre enfant, en toute sérénité · أعِر هاتفك لطفلك بأمان**
